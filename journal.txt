@@ -1,0 +1,7 @@
+Etape 1 : J'ai cree le dossier student-dev-project et initialise Git.
+Etape 2 : J'ai cree le fichier index.html avec ma presentation.
+Etape 3 : J'ai fait mon premier commit avec git add et git commit.
+Etape 4 : J'ai cree un depot distant sur GitHub et connecte mon projet.
+Etape 5 : J'ai envoye mon projet sur GitHub avec git push.
+Difficulte : J'ai eu une erreur 403 car j'utilisais le mauvais compte GitHub.
+Solution : J'ai utilise un Personal Access Token pour m'authentifier.
